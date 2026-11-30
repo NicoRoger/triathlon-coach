@@ -8,7 +8,7 @@
 > validated (n>=8, conf>0.7) · strong (stable >6 mesi).
 
 
-_Last update: 2026-11-23T02:02:59_
+_Last update: 2026-11-30T03:00:09_
 
 ## Calibrazione predizioni
 

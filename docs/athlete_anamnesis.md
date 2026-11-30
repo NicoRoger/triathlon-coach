@@ -42,15 +42,15 @@ spalla dx post borsite + tendinopatia CLB: via libera fisio ai carichi (29/06), 
 
 Nessun mesociclo attivo.
 
-Carico al 2026-11-23: CTL 26.78 | ATL 26.27 | TSB 0.51 | readiness 63/100 (caution)
+Carico al 2026-11-30: CTL 22.67 | ATL 9.66 | TSB 13.01 | readiness 58/100 (caution)
 
 ## Baseline fisiologiche (finestra 28gg)
-- HR riposo: 50 bpm tipica (range 46-64)
-- HRV rMSSD baseline: 79 ms (n=26)
+- HR riposo: 51 bpm tipica (range 48-64)
+- HRV rMSSD baseline: 77 ms (n=19)
 
 ## Pattern osservati (belief non flaggate, weak+)
-- [validated_belief n=8 conf=0.95] HRV crollato domenica (mean z=-1.8, dom 75.8 vs media settimanale 85.5)
-- [validated_belief n=11 conf=0.90] Overpacing ricorrente: pace 1:10-1:21/100m vs CSS 1:20/100m target
+- [validated_belief n=9 conf=0.95] HRV crollato domenica (mean z=-1.8, dom 75.8 vs media settimanale 85.5)
+- [validated_belief n=12 conf=0.95] Overpacing ricorrente: pace 1:10-1:21/100m vs CSS 1:20/100m target
 
 ## Storico test fisiologici
 
