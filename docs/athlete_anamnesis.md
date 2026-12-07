@@ -42,15 +42,19 @@ spalla dx post borsite + tendinopatia CLB: via libera fisio ai carichi (29/06), 
 
 Nessun mesociclo attivo.
 
-Carico al 2026-11-30: CTL 22.67 | ATL 9.66 | TSB 13.01 | readiness 58/100 (caution)
+Carico al 2026-12-07: CTL 26.15 | ATL 21.3 | TSB 4.85 | readiness 63/100 (caution)
 
 ## Baseline fisiologiche (finestra 28gg)
-- HR riposo: 51 bpm tipica (range 48-64)
-- HRV rMSSD baseline: 77 ms (n=19)
+- HR riposo: 50 bpm tipica (range 45-64)
+- HRV rMSSD baseline: 78 ms (n=24)
 
 ## Pattern osservati (belief non flaggate, weak+)
-- [validated_belief n=9 conf=0.95] HRV crollato domenica (mean z=-1.8, dom 75.8 vs media settimanale 85.5)
-- [validated_belief n=12 conf=0.95] Overpacing ricorrente: pace 1:10-1:21/100m vs CSS 1:20/100m target
+- [validated_belief n=10 conf=0.95] HRV crollato domenica (mean z=-1.8, dom 75.8 vs media settimanale 85.5)
+- [validated_belief n=11 conf=0.90] Overpacing ricorrente: pace 1:09-1:21/100m vs CSS 1:20/100m target, con delta negativo fino a -2.4s/100m
+- [validated_belief n=12 conf=0.85] HRV crollato il sabato (mean z=-0.8, sab 70.3 vs media)
+- [validated_belief n=13 conf=0.77] Overpacing ricorrente: pace 1:10-1:21/100m vs CSS 1:20/100m target
+- [weak_belief n=6 conf=0.75] Pacing lento in Z2 (6:21-6:56/km vs target 5:25-6:00/km) a parità di HR 142-150 bpm
+- [weak_belief n=6 conf=0.75] RPE disalignato rispetto al carico oggettivo in fase di fatigue (TSB<-10)
 
 ## Storico test fisiologici
 
