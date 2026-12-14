@@ -42,19 +42,19 @@ spalla dx post borsite + tendinopatia CLB: via libera fisio ai carichi (29/06), 
 
 Nessun mesociclo attivo.
 
-Carico al 2026-12-07: CTL 26.15 | ATL 21.3 | TSB 4.85 | readiness 63/100 (caution)
+Carico al 2026-12-14: CTL 27.39 | ATL 28.44 | TSB -1.05 | readiness 63/100 (caution)
 
 ## Baseline fisiologiche (finestra 28gg)
-- HR riposo: 50 bpm tipica (range 45-64)
-- HRV rMSSD baseline: 78 ms (n=24)
+- HR riposo: 49 bpm tipica (range 45-56)
+- HRV rMSSD baseline: 83 ms (n=22)
 
 ## Pattern osservati (belief non flaggate, weak+)
-- [validated_belief n=10 conf=0.95] HRV crollato domenica (mean z=-1.8, dom 75.8 vs media settimanale 85.5)
-- [validated_belief n=11 conf=0.90] Overpacing ricorrente: pace 1:09-1:21/100m vs CSS 1:20/100m target, con delta negativo fino a -2.4s/100m
-- [validated_belief n=12 conf=0.85] HRV crollato il sabato (mean z=-0.8, sab 70.3 vs media)
-- [validated_belief n=13 conf=0.77] Overpacing ricorrente: pace 1:10-1:21/100m vs CSS 1:20/100m target
-- [weak_belief n=6 conf=0.75] Pacing lento in Z2 (6:21-6:56/km vs target 5:25-6:00/km) a parità di HR 142-150 bpm
-- [weak_belief n=6 conf=0.75] RPE disalignato rispetto al carico oggettivo in fase di fatigue (TSB<-10)
+- [validated_belief n=11 conf=0.95] HRV crollato domenica (mean z=-1.8, dom 75.8 vs media settimanale 85.5)
+- [validated_belief n=12 conf=0.95] Overpacing ricorrente: pace 1:09-1:21/100m vs CSS 1:20/100m target, con delta negativo fino a -2.4s/100m
+- [validated_belief n=13 conf=0.92] HRV crollato il sabato (mean z=-0.8, sab 70.3 vs media)
+- [weak_belief n=7 conf=0.83] Pacing lento in Z2 (6:21-6:56/km vs target 5:25-6:00/km) a parità di HR 142-150 bpm
+- [weak_belief n=7 conf=0.83] RPE disalignato rispetto al carico oggettivo in fase di fatigue (TSB<-10)
+- [weak_belief n=14 conf=0.60] Overpacing ricorrente: pace 1:10-1:21/100m vs CSS 1:20/100m target
 
 ## Storico test fisiologici
 

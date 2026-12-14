@@ -1,9 +1,9 @@
 ## Pattern di recupero
 
-- **HRV crollato domenica (mean z=-1.8, dom 71.8 vs media settimanale 78.5)** (n=4 domeniche, confidence 0.85) → **Prescrizione**: domenica = giorno di riposo completo o attività molto leggera (<Z1). Spostare sessioni di qualità a martedì-mercoledì. **Expected outcome**: HRV domenica +8-12 punti, readiness "green" lunedì, riduzione fatigue flag.
+- **HRV crollato domenica (mean z=-1.8, dom 77.7 vs media settimanale 83.8)** (n=4 domeniche, confidence 0.85) → **Prescrizione**: domenica = giorno di riposo completo o attività molto leggera (<Z1). Spostare sessioni di qualità a martedì-mercoledì. **Expected outcome**: HRV domenica +8-12 punti, readiness "green" lunedì, riduzione fatigue flag.
 - **Readiness "caution" ricorrente con HRV z-score negativo (-1.0 a -1.03)** (n=6 sessioni, confidence 0.8) → **Prescrizione**: quando readiness <65 + HRV z<-0.8, sostituire sessione di qualità con recupero attivo (Z1, 30-40 min) o riposo. Non forzare intensità pianificata. **Expected outcome**: prevenzione overreaching, TSB stabilizzato, riduzione fatigue warning.
 - **Accumulo fatica ricorrente verso fine settimana (TSB -11 a -17, training status "overreaching")** (n=4 cicli, confidence 0.8) → **Prescrizione**: concentrare sessioni di qualità (Z3+) lunedì-mercoledì; giovedì-sabato solo Z1-Z2 o riposo. Ridurre volume totale settimanale di 15-20% per 2 settimane. **Expected outcome**: TSB stabilizzato >-10, readiness domenica >65, prevenzione overreaching cronico.
-- **Mercoledì/Martedì = giorni di miglior HRV (mar 85.3, mer 80.8 vs media settimanale)** (n=4 sett, confidence 0.85) → **Prescrizione**: programmare sessione di qualità principale (Z4 nuoto o Z3-Z4 corsa) martedì o mercoledì mattina. **Expected outcome**: performance +5-8%, compliance zona +20%, sfruttamento finestra di recupero ottimale.
+- **Mercoledì/Martedì = giorni di miglior HRV (mar 90.0, mer 86.2 vs media settimanale)** (n=4 sett, confidence 0.85) → **Prescrizione**: programmare sessione di qualità principale (Z4 nuoto o Z3-Z4 corsa) martedì o mercoledì mattina. **Expected outcome**: performance +5-8%, compliance zona +20%, sfruttamento finestra di recupero ottimale.
 
 ## Pattern per sport
 
@@ -24,10 +24,10 @@
 - **RPE disalignato rispetto al carico oggettivo in fase di fatigue (TSB<-10)** (n=6 sessioni, confidence 0.75) → **Prescrizione**: quando TSB < -10, aggiungere sistematicamente +1 punto alla scala RPE percepita prima di registrare il log. **Expected outcome**: prevenzione del disallineamento carico interno/esterno.
 
 ## Pattern biometrici
-- **HRV crollato il sabato (mean z=-0.8, sab 70.3 vs media)** (n=12 sett, confidence 0.85) → **Prescrizione**: evitare sessioni di qualità il sabato, preferire venerdì o domenica (se riposo). **Expected outcome**: +5 punti HRV recupero, recovery time -8h.
+- **HRV crollato il sabato (mean z=-0.8, sab 70.0 vs media)** (n=12 sett, confidence 0.85) → **Prescrizione**: evitare sessioni di qualità il sabato, preferire venerdì o domenica (se riposo). **Expected outcome**: +5 punti HRV recupero, recovery time -8h.
 
 ## Pattern settimanali
 - **Picco di stress cumulativo a fine ciclo (venerdì-sabato)** (n=4 cicli, confidence 0.8) → **Prescrizione**: anticipare il giorno di scarico settimanale al venerdì pomeriggio anziché domenica. **Expected outcome**: recupero anticipato della baseline HRV.
 
 ## Fattori contestuali
-- **Pattern non ancora osservabile (n insufficiente)** per impatto specifico di variazioni climatiche estreme (>40°C) sulla deriva cardiaca (n=2 sessioni, confidence 0.4 - IPOTESI) → **Prescrizione**: registrare sempre temperatura e umidità percepita nei log delle sessioni lunghe. **Expected outcome**: dataset completo
+- **IPOTESI: impatto critico di temperature estreme (>40°C) sulla deriva cardiaca** (n=2 sessioni, confidence 0.4) → **Prescrizione**: registrare sempre temperatura e umidità percepita nei log delle sessioni lunghe, applicando un cap di HR -10 bpm quando T > 40°C

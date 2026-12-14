@@ -1,14 +1,14 @@
 # Progress Tracker
 
-*Aggiornato automaticamente il 2026-12-07*
+*Aggiornato automaticamente il 2026-12-14*
 
 ## Forma Fisica (CTL Trend)
 
-- **CTL attuale**: 26.1
-- **Delta 90gg**: +12.2 (+88%)
-- **TSB oggi**: 4.8
+- **CTL attuale**: 27.4
+- **Delta 90gg**: +15.6 (+133%)
+- **TSB oggi**: -1.1
 - **Readiness**: 63/100
-- **Trend settimanale**: ↗ (+1.9)
+- **Trend settimanale**: → (+0.4)
 
 ## Zone Fisiologiche
 
@@ -22,10 +22,10 @@
 
 ## Compliance Piano
 
+- Sett. 07/12: ░░░░░░░░░░ 0% (2/0)
 - Sett. 30/11: ░░░░░░░░░░ 0% (2/0)
 - Sett. 23/11: ░░░░░░░░░░ 0% (2/0)
 - Sett. 16/11: ░░░░░░░░░░ 0% (3/0)
-- Sett. 09/11: ░░░░░░░░░░ 0% (3/0)
 
 ## Mesociclo Corrente
 
